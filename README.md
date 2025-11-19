@@ -1,4 +1,5 @@
-📈 Binance Futures Testnet Trading Bot
+#📈 Binance Futures Testnet Trading Bot
+
 A simple, modular trading bot built using Python, python-binance, and a Streamlit UI.
 This bot allows you to place Market and Limit orders on Binance Futures Testnet (USDT-M), with full logging and API error reporting.
 
