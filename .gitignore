@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+.env/
+
+# API Keys / Config Files
+config/keys.json
+*.env
+*.ini
+*.cfg
+
+# Python Cached Files
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# Streamlit Cache
+.streamlit/
+
+# System Files
+.DS_Store
+Thumbs.db
